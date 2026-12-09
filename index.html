@@ -7,6 +7,7 @@
   <meta name="qas-api-origin" content="http://localhost:8080">
   <title>GitHub 저장소 · QA Studio</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/vendor/suit/SUIT-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/vendor/tabler/tabler.min.css">
   <link rel="stylesheet" href="/styles.css">
   <script src="/app.js" defer></script>
@@ -45,6 +46,29 @@
             </a>
             <button id="check-login-button" class="btn btn-outline-secondary" type="button">로그인 확인</button>
           </div>
+          <ol class="qas-steps" aria-label="연결 단계">
+            <li class="qas-step" data-step="login">
+              <span class="qas-step-key" aria-hidden="true">
+                <span class="qas-step-number">1</span>
+                <svg class="icon"><use href="/vendor/lucide/sprite.svg#check"></use></svg>
+              </span>
+              <span class="qas-step-label">GitHub 로그인</span>
+            </li>
+            <li class="qas-step" data-step="install">
+              <span class="qas-step-key" aria-hidden="true">
+                <span class="qas-step-number">2</span>
+                <svg class="icon"><use href="/vendor/lucide/sprite.svg#check"></use></svg>
+              </span>
+              <span class="qas-step-label">GitHub App 설치</span>
+            </li>
+            <li class="qas-step" data-step="repositories">
+              <span class="qas-step-key" aria-hidden="true">
+                <span class="qas-step-number">3</span>
+                <svg class="icon"><use href="/vendor/lucide/sprite.svg#check"></use></svg>
+              </span>
+              <span class="qas-step-label">저장소 확인</span>
+            </li>
+          </ol>
         </div>
         <div class="qas-hero-art">
           <img src="/repository-workflow.webp" width="1200" height="800" alt="" fetchpriority="high">
