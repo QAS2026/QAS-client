@@ -171,6 +171,8 @@ function repositoryRow(repo) {
 
   const visibilityCell = document.createElement('td');
   const visibility = document.createElement('span');
+  visibility.className = 'qas-visibility';
+  visibility.dataset.visibility = repo.privateRepository ? 'private' : 'public';
   visibility.textContent = repo.privateRepository ? '비공개' : '공개';
   visibilityCell.append(visibility);
   row.append(nameCell, visibilityCell);
